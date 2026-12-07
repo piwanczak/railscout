@@ -16,9 +16,9 @@ Exact source: PKP Polskie Linie Kolejowe S.A. timetable data distributed in the
 [Polish Trains GTFS feed](https://mkuran.pl/gtfs/polish_trains.zip) prepared by
 Mikołaj Kuranowski.
 
-- Source generation time reported by the feed: `2026-12-04 02:45:16`
-- Acquisition time: `2026-12-04T08:45:27.802Z`
-- Processing time: `2026-12-06T22:22:58.157Z`
+- Source generation time reported by the feed: `2026-12-07 13:04:46`
+- Acquisition time: `2026-12-07T13:15:17.718Z`
+- Processing time: `2026-12-07T13:15:18.824Z`
 - Processing performed by RailScout: PKP Intercity trips and their service
   dates, stops, platforms, and tracks were selected and converted into compact
   JSON; no claim is made that PKP PLK or the GTFS maintainer approved the
