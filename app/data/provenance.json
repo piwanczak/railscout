@@ -4,9 +4,9 @@
     "sourceUrl": "https://www.plk-sa.pl/klienci-i-kontrahenci/api-otwarte-dane",
     "feedName": "Polish Trains GTFS by Mikołaj Kuranowski",
     "feedUrl": "https://mkuran.pl/gtfs/polish_trains.zip",
-    "sourceGeneratedAt": "2026-12-21 02:45:19",
-    "retrievedAt": "2026-12-21T10:28:59.632Z",
-    "processedAt": "2026-12-21T22:37:47.271Z",
+    "sourceGeneratedAt": "2026-12-22 09:48:28",
+    "retrievedAt": "2026-12-22T10:07:17.702Z",
+    "processedAt": "2026-12-22T10:07:18.677Z",
     "reuseTermsUrl": "https://bip.plk-sa.pl/ponowne-wykorzystywanie"
   },
   "eicStationMapping": {
