@@ -18,7 +18,7 @@ Mikołaj Kuranowski.
 
 - Source generation time reported by the feed: `2026-12-26 02:45:28`
 - Acquisition time: `2026-12-26T09:51:56.535Z`
-- Processing time: `2026-12-27T19:43:21.083Z`
+- Processing time: `2026-12-28T01:02:48.583Z`
 - Processing performed by RailScout: PKP Intercity trips and their service
   dates, stops, platforms, and tracks were selected and converted into compact
   JSON; no claim is made that PKP PLK or the GTFS maintainer approved the
